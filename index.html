@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>尾田 未和子🌙 portfolio</title>
+  <meta name="description" content="尾田 未和子のポートフォリオ">
+  <link rel="icon" type="image/png" sizes="32x32" href="/common/img/favicon.png?3">
+  <link rel="apple-touch-icon" sizes="180x180" href="/common/img/favicon.png?3">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&family=M+PLUS+2:wght@100..900&family=Hina+Mincho&family=ZCOOL+QingKe+HuangYou&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
+  
+  <script src="/common/js/gsap.min.js"></script>
+  <script src="/common/js/ScrollTrigger.min.js"></script>
+
+  <script src="/common/js/common.js"></script>
+
+  <link rel="stylesheet" href="/common/css/reset.css">
+  <link rel="stylesheet" href="/common/css/output.css">
+  
+  <link rel="stylesheet" href="/common/css/common.css">
+</head>
+
+<body>
+  <span id="cuDot" class="cuDot"></span>
+  <span id="cuRing" class="cuRing"></span>
+
+  <!-- <div id="twWrap" class="twWrap">
+    <span id="twOut></span>
+    <span id="twCaret" class="twCaret"></span>
+  </div> -->
+
+  <div id="hzSec" class="hzSec">
+    <main class="hzViewport">
+      <header>
+        <h1 class="pageTtl">Portfolio || 2026</h1>
+        <nav aria-label="サイトメニュー">
+          <ul class="menuParent">
+            <li data-gloNav="hello" data-link="hello" class="menuParentItem">
+              <a href="#HELLO">
+                <span class="menuFirst">HELLO</span>
+                <span class="menuSecond">HELLO</span>
+              </a>
+            </li>
+            <li data-gloNav="design" data-link="design" class="menuParentItem">
+              <a href="#DESIGN">
+                <span class="menuFirst">DESIGN</span>
+                <span class="menuSecond">DESIGN</span>
+              </a>
+            </li>
+            <li data-gloNav="frontend" data-link="frontend" class="menuParentItem">
+              <a href="#FRONTEND">
+                <span class="menuFirst">FRONTEND</span>
+                <span class="menuSecond">FRONTEND</span>
+              </a>
+            </li>
+            <li data-gloNav="web" data-link="web" class="menuParentItem">
+              <a href="/work.html#Web">
+                <span class="menuFirst">Web</span>
+                <span class="menuSecond">Web</span>
+              </a>
+            </li>
+            <li data-gloNav="graphic" data-link="graphic" class="menuParentItem">
+              <a href="/work.html#Graphic">
+                <span class="menuFirst">Graphic</span>
+                <span class="menuSecond">Graphic</span>
+              </a>
+            </li>
+            <li data-gloNav="contact" data-link="contact" class="menuParentItem">
+              <a href="#CONTACT">
+                <span class="menuFirst">CONTACT</span>
+                <span class="menuSecond">CONTACT</span>
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </header>
+
+      <div id="hzTrack" class="hzTrack">
+        <section id="HELLO" data-section="section" class="sectionWrap">
+          <div class="sectionBlock">
+            <div class="flex gap-x-3.5">
+              <div>
+                <p data-animation="fadeBlur" data-animation="fadeIn" class="helloTxt fade-blur fade-in">はじめまして。
+                  <br>コーダー<span class="small">(フロントエンドディベロッパー寄り)</span>の<span class="name">尾田 未和子</span>です。
+                </p>
+                <p data-animation="fadeBlur" data-animation="fadeIn" class="helloTxt_small fade-blur fade-in">JSの使用を得意としたWebサイト制作をしています。</p>
+                <p data-animation="fadeBlur" data-animation="fadeIn" class="nowDoingTxt fade-blur fade-in">
+                  <span>🌱</span>
+                  <span>フロントエンドエンジニアになるべく、React / TS / Next.js 独学中・・<span class="blinkingcursor">・</span><br>大好きなキャラメルポップコーンをレビューできるアプリを開発したので是非見てください</span>
+                </p>
+                <ul class="journeyList">
+                  <li class="journeyListCont">
+                    <h2 class="journeyListCont_top">
+                      <span class="journeyListCont_topTtl">01 // CURRENT</span>
+                      <span class="dot"></span>
+                    </h2>
+                    <p>Webコーダー <span class="spbr">/ フロントエンド志向</span></p>
+                  </li>
+                  <li class="journeyListCont">
+                    <h2 class="journeyListCont_top">
+                      <span class="journeyListCont_topTtl">02 // FUTURE</span>
+                      <span class="dot dashed"></span>
+                    </h2>
+                    <p>フロントエンドエンジニア</p>
+                  </li>
+                </ul>
+              </div>
+              <ul class="journeyList">
+                <li class="journeyListCont">
+                  <h2 class="journeyListCont_top">
+                    <span class="journeyListCont_topTtl">こだわり</span>
+                    <span>My Value</span>
+                  </h2>
+                  <ul>
+                    <li>使いやすさ(Usability)</li>
+                    <li>再利用性(Reusability)</li>
+                    <li>インタラクション・動き(Interaction)</li>
+                    <li>創造性・アイデアを形にする力(Creativity)</li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <!-- <div class="technologies">
+              <p>HTML /CSS /JS /React /TS /Next.js /</dd>
+              <p>HTML</dd>
+              <p>CSS</dd>
+              <p>JS</dd>
+              <p>React</dd>
+              <p>TS</dd>
+              <p>Next.js</dd>
+            </div> -->
+            <p class="desiTxt">
+              Hello, I'm a Coder from Japan, aspiring to become a Front-end Developer.
+            </p>
+          </div>
+          <div class="sectionImg"><canvas data-dustcanvas="HELLO" class="dustCanvas"></canvas></div>
+        </section>
+
+        <section id="DESIGN" data-section="section" class="sectionWrap">
+          <div class="sectionBlock">
+            <p class="desiTxt">
+              I follow UI/UX trends religiously —<br> and I know how to turn “make it pop” into a
+              design that actually works.<span class="blinkingcursor">|</span>
+            </p>
+          </div>
+          <div class="sectionImg"><canvas data-dustcanvas="DESIGN" class="dustCanvas"></canvas></div>
+        </section>
+
+        <section id="FRONTEND" data-section="section" class="sectionWrap">
+          <div class="sectionBlock">
+            <p class="desiTxt">I care about clean, thoughtful code —<br> and I know how to turn design into a smooth,
+              responsive experience.<span class="blinkingcursor">|</span></p>
+          </div>
+          <div class="sectionImg"><canvas data-dustcanvas="FRONTEND" class="dustCanvas"></canvas></div>
+        </section>
+
+        <section id="CONTACT" data-section="section" class="sectionWrap">
+          <div class="sectionBlock">
+            <p>ooo</p>
+          </div>
+          <div class="sectionImg"><canvas data-dustcanvas="CONTACT" class="dustCanvas"></canvas></div>
+        </section>
+      </div>
+    </main>
+
+    <div class="logo"><img src="top/img/logo.svg" alt="" loading="lazy"></div>
+
+    <div class="currentTtlBlock">
+      <div class="pageNumBlock">
+        <span data-currentNumLine="pageNumLine" class="pageNumLine"></span>
+        <span data-currentNum="pageNum" class="pageNum"></span>
+      </div>
+      <p data-currentTtl="currentTtl" class="currentTtl"></p>
+    </div>
+
+    
+    <!-- <div class="glitch">
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+      <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
+    </div> -->
+  </div>
+</body>
+
+</html>

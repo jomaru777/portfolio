@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_2" data-name="レイヤー 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24.1 24.05">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #333;
+        stroke-width: 0px;
+      }
+    </style>
+  </defs>
+  <g id="SPメニュー">
+    <path class="cls-1" d="M1.73,0l10.32,10.27L22.37,0l1.73,1.68-10.37,10.32,10.37,10.32-1.73,1.68-10.32-10.27L1.73,24.05l-1.73-1.68,10.37-10.37L0,1.68,1.73,0Z"/>
+  </g>
+</svg>

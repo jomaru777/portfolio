@@ -1,0 +1,792 @@
+@charset "utf-8";
+
+.only-sp {
+  display: none !important;
+}
+
+.only-pc {
+  display: block !important;
+}
+
+*,
+*::before,
+*::after {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  font-family: "M PLUS 1p", "Hind", "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.7;
+  letter-spacing: 0.05em;
+  -webkit-text-size-adjust: 100%;
+  width: 100%;
+  height: 100%;
+}
+
+h1 {
+  font-size: 56px;
+  text-align: left;
+  border-bottom: 5px solid #000;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 24px;
+}
+
+h3 {
+  font-size: 32px;
+  margin-right: 5%;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.big-wrapper {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  padding-top: 7%;
+}
+
+.footer-content {
+  width: 93%;
+  max-width: 100%;
+  margin: 0 0 0 auto;
+}
+
+body {
+  animation: fadein 3s forwards;
+}
+
+@keyframes fadein {
+  0% {
+    opacity: 0
+  }
+
+  100% {
+    opacity: 1
+  }
+}
+
+/*=================== リスト =================================  */
+.content-top {
+  text-align: center;
+}
+
+.content-top img {
+  display: block;
+  margin: 0 auto 3%;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4% auto;
+  width: 90%;
+}
+
+.flex>span {
+  font-size: 45px;
+  padding: 0px 5px;
+  display: block;
+  margin-left: 10px;
+}
+
+.flex h2 {
+  margin-right: auto;
+  display: inline-block;
+}
+
+.flex h2 span {
+  display: inline-block;
+  font-size: 20px;
+  padding: 0px;
+  margin-left: 0px;
+}
+
+.flex-pic {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.flex-pic img {
+  width: 50%;
+  align-self: flex-start;
+}
+
+.content-detail {
+  font-size: 24px;
+  margin: 5% auto 0;
+  width: 88%;
+}
+
+.content-detail-list {
+  display: flex;
+  text-align: left;
+  margin: 50px 0;
+}
+
+.content-detail-list dt {
+  padding-left: 1%;
+}
+
+.content-detail-list dd {
+  width: 75%;
+  margin: 0 0 0 auto;
+}
+
+/* ==========================  スタイル別 =================================  */
+/* logo img */
+img.for-tourism-logo {
+  margin-bottom: 0;
+}
+
+/* logo span */
+.for-tourism-logo-click {
+  font-size: 24px;
+  font-weight: 700;
+  color: #666;
+}
+
+.for-tourism-logo-click:hover {
+  opacity: 0.8;
+}
+
+/* PDFのロゴ */
+dt img {
+  width: 25px;
+  vertical-align: text-top;
+  margin: 0 3px;
+}
+
+dd img {
+  width: 35px;
+}
+
+/* PDF flex */
+.pdf-flex {
+  display: flex;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 100%;
+}
+
+/* PDFの大きさ */
+.pdf {
+  margin: 3% 0;
+}
+
+embed {
+  width: 100%;
+  max-width: auto;
+  height: 500px;
+}
+
+/* wireframe */
+dd.wireframe {
+  display: flex;
+  justify-content: center;
+}
+
+dd.wireframe img {
+  width: 40%;
+  max-width: 100%;
+  height: auto;
+}
+
+/* urlの文字 */
+.url-text {
+  font-size: 32px;
+  color: #000;
+  padding: 2px 15px;
+  transition: 0.3s;
+}
+
+.url-text:hover {
+  opacity: 0.8;
+  color: #666;
+}
+
+/* adスライダーの設定 */
+.list-slider {
+  position: relative;
+  padding: 0 10px;
+}
+
+.slick-prev,
+.slick-next {
+  cursor: pointer;
+  position: absolute;
+  top: 40%;
+  bottom: 40%;
+  outline: none;
+  border-top: 3px solid #666;
+  border-right: 3px solid #666;
+  height: 15px;
+  width: 15px;
+}
+
+.list-slider .slick-prev {
+  left: 3.5%;
+  transform: rotate(-135deg);
+  z-index: 1;
+}
+
+.list-slider .slick-next {
+  right: 3.5%;
+  transform: rotate(45deg);
+  z-index: 1;
+}
+
+.list-slider .slick-dots {
+  text-align: center;
+  margin: 0 auto;
+}
+
+.list-slider .slick-dots li {
+  display: inline-block;
+  margin: 0 5px;
+}
+
+.list-slider .slick-dots button {
+  color: transparent;
+  outline: none;
+  width: 8px;
+  height: 8px;
+  display: block;
+  border-radius: 50%;
+  background: #ccc;
+}
+
+.list-slider .slick-dots .slick-active button {
+  background: #000;
+}
+
+/* ========================== リンク =================================  */
+.link {
+  text-align: center;
+  font-size: 24px;
+  margin: 10% 0 0 0;
+}
+
+.link a {
+  transition: 1s;
+}
+
+.link a:hover {
+  opacity: .6;
+}
+
+.link span {
+  padding: 0 50px;
+}
+
+/* ==========================  footer =================================  */
+.footer {
+  width: 100%;
+  max-width: 100%;
+  background: #000;
+  margin-top: 15%;
+  color: #fff;
+}
+
+.footer-content {
+  display: flex;
+  align-items: flex-start;
+}
+
+.footer-text {
+  margin: 0 0 0 3%;
+}
+
+.footer-text h1 {
+  letter-spacing: 0.15em;
+  font-size: 3.6vw;
+  margin: 0 0 15% 0;
+}
+
+.footer-bottom small {
+  font-size: 1.35vw;
+  display: block;
+}
+
+.footer-bottom .my-email {
+  font-size: 3.0vw;
+  color: #fff;
+}
+
+/* 回る-2 */
+@keyframes rotation {
+  0% {
+    transform: rotateZ(0);
+  }
+
+  100% {
+    transform: rotateZ(360deg);
+  }
+}
+
+
+.circle-2 {
+  margin: -10% 2% 0 auto;
+  width: 25%;
+}
+
+
+.circle-2 svg {
+  animation: 80s linear infinite rotation;
+}
+
+
+/*=============　トップへ戻るボタン　==========================================*/
+/* .back-to-top {
+  position: fixed;
+  bottom: 1%;
+  right: 0.5%;
+  visibility: hidden;
+  pointer-events: none;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.back-to-top a {
+  display: block;
+}
+
+.back-to-top.active {
+  visibility: visible;
+  pointer-events: all;
+  opacity: 1;
+  transition: 0.3s;
+}
+
+.back-to-top svg {
+  width: 100%;
+  max-width: 75px;
+  height: auto;
+} */
+
+/*=============　レスポンシブ　==========================================*/
+@media screen and (max-width: 768px) {
+  .only-pc {
+    display: none !important;
+  }
+
+  .only-sp {
+    display: block !important;
+  }
+
+  *,
+  *::before,
+  *::after {
+    -webkit-box-sizing: border-box;
+    box-sizing: border-box;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+  }
+
+  html,
+  body {
+    font-family: "M PLUS 1p", "Hind", "Noto Sans JP", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.7;
+    letter-spacing: 0.05em;
+    -webkit-text-size-adjust: 100%;
+    width: 100%;
+    height: 100%;
+  }
+
+  h1 {
+    font-size: 24px;
+    text-align: left;
+    border-bottom: 5px solid #000;
+    margin-bottom: 10px;
+  }
+
+  h2 {
+    font-size: 15px;
+  }
+
+  h3 {
+    font-size: 17px;
+    margin-right: 0%;
+    white-space: nowrap;
+    margin: 0 10px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .big-wrapper {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    padding-top: 20%;
+  }
+
+  .footer-content {
+    max-width: 93%;
+    margin: 0 0 0 auto;
+  }
+
+  body {
+    animation: fadein 3s forwards;
+  }
+
+  @keyframes fadein {
+    0% {
+      opacity: 0
+    }
+
+    100% {
+      opacity: 1
+    }
+  }
+
+  /* ========================== リスト sp=================================  */
+
+  .content-top {
+    text-align: center;
+  }
+
+  .content-top img {
+    display: block;
+    margin: 0 auto 15%;
+  }
+
+  .flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 5% auto;
+    width: 90%;
+  }
+
+  .flex>span {
+    font-size: 25px;
+    padding: 0px 5px;
+    display: block;
+    margin-left: 10px;
+  }
+
+  .flex h2 {
+    margin-right: auto;
+    display: inline-block;
+    text-align: left;
+  }
+
+  .flex h2 span {
+    display: inline-block;
+    font-size: 15px;
+    padding: 0px;
+    margin-left: 0px;
+  }
+
+  .flex-pic {
+    display: block;
+  }
+
+  .flex-pic img {
+    width: 100%;
+    align-self: flex-start;
+  }
+
+  .content-detail {
+    font-size: 18px;
+    margin: 5% auto 0;
+    width: 90%;
+  }
+
+  .content-detail-list {
+    display: block;
+    text-align: left;
+    margin: 30px auto;
+  }
+
+  .content-detail-list dt {
+    width: 100%;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 18px;
+    padding-left: 0%;
+  }
+
+  .content-detail-list dd {
+    width: 100%;
+    margin: 0 auto;
+    font-size: 14px;
+    margin-inline: auto;
+    max-inline-size: max-content;
+  }
+
+  /* 個別の設定 sp*/
+  .center-title {
+    text-align: center;
+  }
+
+  /* ==========================  スタイル別 sp  =================================  */
+
+  /* logo img sp*/
+  img.for-tourism-logo {
+    margin-bottom: 0;
+  }
+
+  /* logo span sp*/
+  .for-tourism-logo-click {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 5%;
+    color: #666;
+    padding: 2px 15px;
+    display: block;
+  }
+
+  .for-tourism-logo-click:hover {
+    opacity: 0.8;
+  }
+
+  /* PDFのロゴ sp*/
+  dt img {
+    width: 3%;
+    vertical-align: middle;
+    margin: 0 3px;
+  }
+
+  dd img {
+    width: 3%;
+    vertical-align: middle;
+  }
+
+  /* PDF flex sp*/
+  .pdf-flex {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  /* PDFの大きさ sp*/
+  .pdf {
+    margin: 3% 0;
+  }
+
+  embed {
+    width: 100%;
+    max-width: auto;
+    height: 500px;
+  }
+
+  /* wireframe sp*/
+  dd.wireframe {
+    display: flex;
+    justify-content: center;
+  }
+
+  dd.wireframe p {
+    text-align: center;
+  }
+
+  dd.wireframe div {
+    width: 50%;
+    margin: 0 auto;
+  }
+
+  dd.wireframe img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  /* urlの文字 sp*/
+  .url-text {
+    font-size: 16px;
+    color: #000;
+    padding: 2px 15px;
+    transition: 0.3s;
+  }
+
+  .url-text:hover {
+    opacity: 0.8;
+    color: #666;
+  }
+
+  /* adスライダーの設定 sp*/
+  .list-slider {
+    position: relative;
+    padding: 0 10px;
+  }
+
+  .slick-prev,
+  .slick-next {
+    cursor: pointer;
+    position: absolute;
+    top: 40%;
+    bottom: 40%;
+    outline: none;
+    border-top: 3px solid #666;
+    border-right: 3px solid #666;
+    height: 15px;
+    width: 15px;
+  }
+
+  .list-slider .slick-prev {
+    left: 3.5%;
+    transform: rotate(-135deg);
+    z-index: 1;
+  }
+
+  .list-slider .slick-next {
+    right: 3.5%;
+    transform: rotate(45deg);
+    z-index: 1;
+  }
+
+  .list-slider .slick-dots {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .list-slider .slick-dots li {
+    display: inline-block;
+    margin: 0 5px;
+  }
+
+  .list-slider .slick-dots button {
+    color: transparent;
+    outline: none;
+    width: 8px;
+    height: 8px;
+    display: block;
+    border-radius: 50%;
+    background: #ccc;
+  }
+
+  .list-slider .slick-dots .slick-active button {
+    background: #000;
+  }
+
+  /* ========================== リンク sp =================================  */
+  .link {
+    text-align: center;
+    font-size: 14px;
+    margin: 15% 0 0 0;
+  }
+
+
+  .link a {
+    transition: 1s;
+  }
+
+  .link a:hover {
+    opacity: .6;
+  }
+
+
+  .link span {
+    padding: 0 15px;
+  }
+
+  /* ====================================  FOOTER　sp ===========================================  */
+  .footer {
+    width: 100%;
+    max-width: 100%;
+    background: #000;
+    margin-top: 20%;
+    color: #fff;
+  }
+
+  .footer-content {
+    display: flex;
+    align-items: center;
+  }
+
+  .footer-text {
+    margin: 0 0 0 3%;
+  }
+
+  .footer-text h1 {
+    letter-spacing: 0.15em;
+    font-size: 24px;
+    margin: 0 0 5% 0;
+  }
+
+  .footer-bottom small {
+    font-size: 10px;
+    display: block;
+  }
+
+  .footer-bottom .my-email {
+    font-size: 20px;
+    color: #fff;
+  }
+
+  /* 回る-2 sp*/
+  @keyframes rotation {
+    0% {
+      transform: rotateZ(0);
+    }
+
+    100% {
+      transform: rotateZ(360deg);
+    }
+  }
+
+  .circle-2 {
+    margin: -35% 3% 0 -12%;
+    width: 30%;
+  }
+
+  .circle-2 svg {
+    animation: 80s linear infinite rotation;
+  }
+
+  /*=============　トップへ戻るボタン　sp ==========================================*/
+  /* .back-to-top {
+    position: fixed;
+    bottom: 1%;
+    right: 0.5%;
+    visibility: hidden;
+    pointer-events: none;
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  .back-to-top.active {
+    visibility: visible;
+    pointer-events: all;
+    opacity: 1;
+    transition: 0.3s;
+  }
+
+  .back-to-top svg {
+    width: 100%;
+    max-width: 45px;
+    height: auto;
+  } */
+}

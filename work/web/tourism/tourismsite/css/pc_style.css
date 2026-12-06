@@ -1,0 +1,973 @@
+@charset "UTF-8";
+@media (min-width: 769px) {
+  /* * {
+    outline: 1px solid red;
+  } */
+
+  .only-sp {
+    display: none !important;
+  }
+
+  .big-wrapper {
+    position: relative;
+  }
+
+  .main-wrapper,
+  .info-wrapper,
+  .members,
+  .banner {
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  /*=============HEADER =========================================*/
+  .header-flex {
+    margin: 30px 0;
+  }
+
+  header .logo {
+    padding-right: 1%;
+  }
+
+  header.logo img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .top-flex {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .header-top {
+    width: 55%;
+    max-width: 100%;
+  }
+
+  .sub-content {
+    display: flex;
+    justify-content: flex-end;
+    margin: 0 auto;
+    align-items: center;
+  }
+
+  .content {
+    padding: 5px;
+  }
+
+  .midle,
+  .right {
+    margin: 0 0 0 10px;
+  }
+
+  /* TEL&FAXについて */
+  .left {
+    background-color: #004076;
+    width: 255px;
+    max-width: 100%;
+    height: 15%;
+    border-radius: 20px;
+    text-align: center;
+  }
+
+  .left a {
+    color: #fff;
+    padding-left: 10px;
+  }
+
+  .tel a::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/header_phone_pc.svg) no-repeat center;
+    width: 12px;
+    height: 12px;
+    transform: translate(-3px, 0px);
+    margin-left: 3px;
+  }
+
+  .tel:hover {
+    opacity: 0.7;
+  }
+
+  .fax a::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/header_fax_pc.svg) no-repeat center;
+    width: 12px;
+    height: 12px;
+    transform: translate(-6px, 0px);
+    margin-left: 6px;
+  }
+
+  .fax:hover {
+    opacity: 0.7;
+  }
+
+  /* ガイドとQ&Aについて */
+  .guide,
+  .Q {
+    font-size: 12px;
+    padding: 5px;
+  }
+
+  .guide::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/header_flag_pc.svg) no-repeat center;
+    width: 13px;
+    height: 12px;
+    transform: translate(-3px, 0px);
+    margin-left: 3px;
+  }
+
+  .Q::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/header_q_pc.svg) no-repeat center;
+    width: 12px;
+    height: 12px;
+    transform: translate(-6px, 0px);
+    margin-left: 6px;
+  }
+
+  /* 会員登録について */
+  .right {
+    position: relative;
+  }
+
+  .drop-down {
+    display: none;
+    width: 180px;
+    position: absolute;
+    right: 8%;
+    margin-top: 5px;
+    z-index: 10;
+  }
+
+  .right:hover .drop-down {
+    display: block;
+    /*Gナビメニューにホバーしたら表示*/
+  }
+
+  .drop-down-list {
+    background-color: #fff;
+    position: relative;
+    max-width: 100%;
+    height: auto;
+    text-align: left;
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+  }
+
+  .drop-down-list:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+    transition: all 0.3s;
+  }
+
+  .drop-down-list a:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+    transition: all 0.3s;
+  }
+
+  .drop-down-list a {
+    text-decoration: none;
+    font-size: 14px;
+    display: block;
+    padding: 15px 32% 15px 5px;
+  }
+
+  .right img {
+    position: relative;
+  }
+
+  .right img:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+    transition: all 0.3s;
+  }
+
+  /*========= グローバルナビレイアウトのためのCSS ============================*/
+  .g-nav {
+    padding-top: 35px;
+    align-items: center;
+  }
+
+  .g-nav-list a:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+    transition: all 0.3s;
+  }
+
+  .g-nav-list ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  }
+
+  .g-nav li {
+    list-style: none;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .g-nav li a {
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+  }
+
+  /* ナビのドロップメニュー */
+  .for-g-nav-drop {
+    position: relative;
+  }
+
+  .gnav-drop-down {
+    display: none;
+    position: absolute;
+    width: 130px;
+    left: -11%;
+    z-index: 2;
+  }
+
+  .gnav-drop-down a {
+    font-size: 14px;
+  }
+
+  .for-g-nav-drop:hover .gnav-drop-down {
+    display: block;
+  }
+
+  .g-nav-drop-down-list {
+    background-color: #fff;
+    max-width: 100%;
+    height: auto;
+    padding: 15px 5px;
+    text-align: left;
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+    z-index: 2;
+    position: relative;
+  }
+
+  .g-nav-drop-down-list:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+    transition: all 0.3s;
+  }
+
+  .g-nav-drop-down-list a:hover {
+    transform: translateY(-2px);
+    opacity: 0.7;
+    transition: all 0.3s;
+  }
+
+  .g-nav-drop-down-list:first-child {
+    margin-top: 9%;
+  }
+
+  .g-nav-drop-down-list a {
+    text-decoration: none;
+  }
+
+  /* ナビの飾りアイコン */
+  .nation::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/nav_nationtour.svg) no-repeat center;
+    width: 25px;
+    height: 42px;
+    margin-right: 8px;
+    transform: translateY(10px);
+  }
+
+  .group::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/nav_grouptour.svg) no-repeat center;
+    width: 54px;
+    height: 32px;
+    margin-right: 8px;
+    transform: translateY(10px);
+  }
+
+  .inquiry::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/nav_book.svg) no-repeat center;
+    width: 32px;
+    height: 37px;
+    margin-right: 8px;
+    transform: translateY(10px);
+  }
+
+  .shop::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/nav_shop.svg) no-repeat center;
+    width: 37px;
+    height: 38px;
+    margin-right: 8px;
+    transform: translateY(10px);
+  }
+
+  /*=============　main-view　=========================================*/
+  .main-view {
+    background: url(../img/main-view.webp);
+    background-repeat: no-repeat;
+    background-position: left;
+    background-size: cover;
+    height: 525px;
+    display: flex;
+  }
+
+  .for-top {
+    width: 1045px;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row-reverse;
+    align-items: center;
+  }
+
+  /*====================メインビジュアルスライダー========================*/
+
+  .for-position {
+    width: 600px;
+    height: auto;
+    margin: 0 15px;
+    max-width: 57%;
+  }
+
+  /* スライダー設定 */
+  .h-slider {
+    position: relative;
+    padding: 0 10px;
+  }
+  .h-slider img {
+    width: 100%;
+  }
+  .h-slider img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+  }
+
+  /*矢印の設定*/
+  /*戻る、次へ矢印の位置*/
+  .h-slider.slick-prev,
+  .h-slider.slick-next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    bottom: 50%;
+    outline: none;
+    border-top: 3px solid #666;
+    border-right: 3px solid #666;
+    height: 15px;
+    width: 15px;
+  }
+
+  .h-slider.slick-prev {
+    /*戻る矢印の位置と形状*/
+    left: -2.5%;
+    transform: rotate(-135deg);
+  }
+
+  .h-slider.slick-next {
+    /*次へ矢印の位置と形状*/
+    right: -2.5%;
+    transform: rotate(45deg);
+  }
+
+  /*ドットナビゲーションの設定*/
+  .h-slider.slick-dots {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .h-slider.slick-dots li {
+    display: inline-block;
+    margin: 0 5px;
+  }
+
+  .h-slider.slick-dots button {
+    color: transparent;
+    outline: none;
+    width: 8px;
+    height: 8px;
+    display: block;
+    border-radius: 50%;
+    background: #ccc;
+    /*ドットボタンの色*/
+  }
+
+  .h-slider.slick-dots .slick-active button {
+    background: #333;
+    /*ドットボタンの現在地表示の色*/
+  }
+
+  /*=============　カレンダーレイアウト　=========================================*/
+  .search-content {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 36px;
+    padding: 5%;
+    text-align: center;
+    width: 395px;
+    height: 391px;
+    margin-left: 5px;
+    max-width: 38%;
+  }
+
+  .from-area input,
+  .destination-area select,
+  .for-calendar select,
+  .keyword-area input {
+    text-align: center;
+    padding: 7px;
+    width: 100%;
+    height: 40px;
+    background-color: #fff;
+    border: 1px solid #bfbfbf;
+    border-radius: 7px;
+    appearance: menulist;
+  }
+
+  .search-content-flex {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .from-area,
+  .destination-area {
+    width: 45%;
+  }
+
+  .from-area {
+    margin-right: 20px;
+  }
+
+  .month-area {
+    margin-top: 40px;
+  }
+
+  .keyword-area {
+    margin-top: 30px;
+  }
+
+  /* カレンダーのアイコン */
+  .for-calendar {
+    position: relative;
+  }
+
+  .for-calendar::before {
+    position: absolute;
+    display: inline-block;
+    content: "";
+    background: url(../img/header-button_calendar.svg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    width: 19px;
+    height: 20px;
+    right: 24%;
+    top: 39%;
+    transform: translateX(-24%);
+    transform: translateY(-39%);
+  }
+
+  /* フリーワード */
+  .keyword-area input {
+    margin-bottom: 2px;
+  }
+
+  /* 例文 */
+  .example-sentence {
+    font-size: 10px;
+    font-weight: 400;
+    text-align: right;
+    margin: 0 10px;
+  }
+
+  /* 検索ボタン */
+  .serch-button {
+    margin: 30px auto 0;
+    width: 150px;
+    height: auto;
+  }
+
+  .serch-button input {
+    padding: 5px 40px;
+    background-color: #74b290;
+    color: #fff;
+    border-radius: 7px;
+    border: none;
+  }
+
+  .serch-button :hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+    opacity: 0.7;
+  }
+
+  /*===================フリープラン＆パッケージプランスライダー　==========*/
+  .f-slider,
+  .p-slider {
+    width: 95%;
+    margin: 0 auto;
+  }
+
+  .f-slider .slick-slide,
+  .p-slider .slick-slide {
+    transform: scale(0.8);
+    /*左右の画像のサイズを80%に*/
+    transition: all 0.4s;
+    opacity: 0.5;
+  }
+
+  .f-slider .slick-slide.slick-center,
+  .p-slider .slick-slide.slick-center {
+    transform: scale(1);
+    /*中央の画像のサイズだけ等倍に*/
+    opacity: 1;
+  }
+
+  /*矢印の設定*/
+  /*戻る、次へ矢印の位置*/
+  .slick-prev,
+  .slick-next {
+    position: absolute;
+    top: 50%;
+    cursor: pointer;
+    outline: none;
+    /*クリックをしたら出てくる枠線を消す*/
+    border-top: 3px solid #666;
+    /*矢印の色*/
+    border-right: 3px solid #666;
+    /*矢印の色*/
+    height: 15px;
+    width: 15px;
+  }
+
+  .slick-prev {
+    /*戻る矢印の位置と形状*/
+    left: -1.5%;
+    transform: rotate(-135deg);
+  }
+
+  .slick-next {
+    /*次へ矢印の位置と形状*/
+    right: -1.5%;
+    transform: rotate(45deg);
+  }
+
+  /*ドットナビゲーションの設定*/
+  .slick-dots {
+    display: flex;
+    justify-content: center;
+    align-self: end;
+    padding-bottom: 20px;
+    margin-top: 7px;
+  }
+
+  .slick-dots li {
+    margin: 0 5px;
+  }
+
+  .slick-dots button {
+    color: transparent;
+    outline: none;
+    width: 8px;
+    height: 8px;
+    display: block;
+    border-radius: 50%;
+    background: #ccc;
+    /*ドットボタンの色*/
+  }
+
+  .slick-dots .slick-active button {
+    background: #333;
+    /*ドットボタンの現在地表示の色*/
+  }
+
+  figure {
+    display: table;
+  }
+
+  figcaption {
+    display: table-caption;
+    caption-side: bottom;
+  }
+
+  /*=============　free-planの中身　===============*/
+  .free-plan {
+    margin: 0 auto;
+    margin-top: 80px;
+  }
+
+  ul.f-slider .free-slick-slide:nth-child(even) {
+    background-color: #f3f3f3;
+  }
+
+  .free-plan h2 {
+    margin-left: 30px;
+  }
+
+  .free-plan p {
+    font-size: 18px;
+    padding: 10px 0;
+    margin-left: 30px;
+  }
+
+  .free-plan.f-slider {
+    justify-content: center;
+  }
+
+  figcaption.free-plan-detail {
+    padding: 5px;
+  }
+
+  .free-plan img:hover {
+    transform: scale(1.02, 1.02);
+    transition: all 0.3s;
+  }
+
+  /*=============　package-planの中身　===============*/
+  .package-plan {
+    margin: 0 auto;
+    margin-top: 80px;
+  }
+
+  .package-plan h2 {
+    margin-left: 30px;
+  }
+
+  ul.p-slider .package-slick-slide:nth-child(odd) {
+    background-color: #f3f3f3;
+  }
+
+  .package-plan p {
+    font-size: 18px;
+    padding: 10px 0;
+    margin-left: 30px;
+  }
+
+  .package-plan.p-slider {
+    justify-content: center;
+  }
+
+  figcaption.package-plan-detail {
+    padding: 5px;
+  }
+
+  .package-plan img:hover {
+    transform: scale(1.02, 1.02);
+    transition: all 0.3s;
+  }
+
+  /*=============　このプランを見る　=================================*/
+  .plan-button > a {
+    background-color: #e5983c;
+    color: #fff;
+    font-weight: 700;
+    width: 200px;
+    height: auto;
+    margin: 10px auto 30px;
+    padding: 5px 0;
+    display: block;
+    text-align: center;
+  }
+
+  .plan-button > a:hover {
+    transition: 0.5s;
+    transform: translateY(-2px);
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+    opacity: 0.7;
+  }
+
+  /*=============　お問い合わせボタンー　=================================*/
+  .background {
+    background-color: #e6eaed;
+    height: 135px;
+    margin: 100px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .book-btn-area {
+    display: block;
+    background: #004076;
+    width: 355px;
+    height: auto;
+    border-radius: 40px;
+    text-align: center;
+    margin: 25px 0;
+  }
+
+  p.text {
+    padding: 5px;
+  }
+
+  .text a {
+    color: #fff;
+  }
+
+  .detail-text {
+    font-size: 18px;
+  }
+
+  .book-text {
+    font-size: 24px;
+  }
+
+  .book-btn-area:hover {
+    transform: translateY(-2px);
+    transition: 0.5s;
+    background: #00146d;
+  }
+
+  /*=============　members　==========================================*/
+  .members-banner {
+    max-width: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+
+  .members-banner img {
+    max-width: 100%;
+    object-fit: contain;
+  }
+
+  .members span {
+    display: inline-block;
+    text-align: center;
+    background-color: #f4ebb6;
+    width: 60vw;
+    max-width: 100%;
+    padding: 10px;
+    font-size: 28px;
+    position: absolute;
+    right: 0;
+    bottom: 3%;
+    border-radius: unset;
+  }
+
+  .members span:hover {
+    transform: translateY(-2px);
+    transition: 0.5s;
+    box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+      0 3px 6px rgba(51, 51, 51, 0.08);
+    opacity: 1;
+  }
+
+  /*=============　info　===================================================*/
+  .info-wrapper {
+    margin: 120px auto;
+  }
+
+  .info-wrapper h3 {
+    text-align: center;
+    margin-bottom: 35px;
+    font-weight: 700;
+  }
+
+  .info-detail {
+    width: 100%;
+    height: 300px;
+    max-width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #333;
+    border-radius: 26px;
+    padding: 3% 2%;
+    position: relative;
+  }
+
+  .scroll-box {
+    overflow-y: scroll;
+    margin-right: 5%;
+    max-height: 100%;
+  }
+
+  .scroll-box time {
+    font-size: 14px;
+    font-weight: 400;
+  }
+
+  .info-detail p {
+    color: #204893;
+    padding: 8px 0;
+  }
+
+  .detail1 span,
+  .detail2 span {
+    background-color: #73cfe5;
+    color: #fff;
+    font-size: 14px;
+    width: 140px;
+    text-align: center;
+    margin: 0 5px;
+  }
+
+  .detail3 span,
+  .detail4 span {
+    background-color: #e77285;
+    color: #fff;
+    font-size: 14px;
+    width: 140px;
+    text-align: center;
+    margin: 0 5px;
+  }
+
+  .detail1 p,
+  .detail2 p,
+  .detail3 p {
+    border-bottom: none;
+  }
+
+  .detail1,
+  .detail2,
+  .detail3,
+  .detail4 {
+    padding: 10px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .info-detail:after {
+    background: url(../img/info_more-view.svg) no-repeat right 100%;
+    content: "";
+    display: inline-block;
+    width: 80px;
+    height: 25px;
+    top: 89%;
+    right: 2%;
+    position: absolute;
+  }
+
+  /*=============　banner　===================================================*/
+  .banner {
+    margin: 0 auto 120px;
+    display: flex;
+    justify-content: center;
+  }
+  .banner img {
+    max-width: 100%;
+  }
+
+  .banner1,
+  .banner2,
+  .banner3 {
+    margin: 0px;
+  }
+
+  /*=============　SNSのアイコン　==========================================*/
+  .icon-content {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 120px;
+  }
+
+  .icon-content img {
+    width: 80%;
+    height: auto;
+  }
+
+  .icon-content li {
+    padding: 0px 30px;
+  }
+
+  /*=============　FOOTER　===================================================*/
+  .footer-wrapper {
+    margin: 30px 0 100px;
+    position: relative;
+  }
+
+  .book-area {
+    background-color: #e6eaed;
+    max-width: 100%;
+    text-align: center;
+    padding: 35px;
+    margin-bottom: 40px;
+  }
+
+  .book-area p {
+    color: #212a60;
+    font-weight: 400;
+    font-size: 21px;
+  }
+
+  .book-area .tel {
+    font-size: 36px;
+    font-weight: 400;
+    text-align: center;
+  }
+
+  .book-area .tel ::before {
+    content: "";
+    display: inline-block;
+    background: url(../img/book-area_icon.png) no-repeat;
+    background-size: contain;
+    background-position: bottom;
+    width: 37px;
+    height: 37px;
+  }
+
+  .book-area .tel a:hover {
+    opacity: 0.7;
+  }
+
+  .bottom-area {
+    margin: 0 auto 40px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+  }
+
+  .bottom-area p {
+    padding: 0 10px;
+  }
+
+  .bottom-area h1 {
+    padding: 10px 0;
+  }
+
+  .footer-text1,
+  .footer-text2 {
+    display: flex;
+    justify-content: center;
+  }
+
+  .footer-text1 p,
+  .footer-text2 p {
+    margin: 20px;
+  }
+
+  h1.footer-logo {
+    text-align: center;
+    padding: 10px 0 20px 0;
+  }
+
+  /*=============　トップへ戻るボタン　==========================================*/
+  .back-to-top {
+    position: fixed;
+    bottom: 5px;
+    right: 5px;
+  }
+
+  .back-to-top img {
+    width: 80%;
+    height: auto;
+  }
+}

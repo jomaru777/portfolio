@@ -1,0 +1,765 @@
+@charset "UTF-8";
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (min-width: 769px) {
+    .only-sp {
+        display: none !important;
+    }
+
+    /* {
+        outline: 1px solid magenta;
+    }*/
+
+    .big-wrapper {
+        position: relative;
+    }
+
+    .banner {
+        max-width: 100%;
+        width: 1200px;
+        margin: 0 auto;
+    }
+
+    /*=============　サイト共通　===============*/
+    section {
+        margin-bottom: 30px;
+    }
+
+    /*=============　タイトル設定　===============*/
+    .sub-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #333333;
+        text-align: center;
+        margin: 30px auto 50px;
+    }
+
+    .service-title {
+        font-size: 18px;
+        font-weight: 700;
+        color: #333333;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .second_service ul li {
+        font-size: 24px;
+    }
+
+    /*=============HEADER ===============*/
+    .header-flex {
+        margin: 30px 0;
+    }
+
+    header .logo {
+        padding-right: 1%;
+    }
+
+    header.logo img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .top-flex {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .header-top {
+        width: 55%;
+        max-width: 100%;
+    }
+
+    .sub-content {
+        display: flex;
+        justify-content: flex-end;
+        margin: 0 auto;
+        align-items: center;
+    }
+
+    .content {
+        padding: 5px;
+    }
+
+    .midle,
+    .right {
+        margin: 0 0 0 10px;
+    }
+
+    /* TEL&FAXについて */
+    .left {
+        background-color: #004076;
+        width: 255px;
+        max-width: 100%;
+        height: 15%;
+        border-radius: 20px;
+        text-align: center;
+    }
+
+    .left a {
+        color: #fff;
+        padding-left: 10px;
+    }
+
+    .tel a::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/header_phone_pc.svg) no-repeat center;
+        width: 12px;
+        height: 12px;
+        transform: translate(-3px, 0px);
+        margin-left: 3px;
+    }
+
+    .tel:hover {
+        opacity: 0.7;
+    }
+
+    .fax a::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/header_fax_pc.svg) no-repeat center;
+        width: 12px;
+        height: 12px;
+        transform: translate(-6px, 0px);
+        margin-left: 6px;
+    }
+
+    .fax:hover {
+        opacity: 0.7;
+    }
+
+    /* ガイドとQ&Aについて */
+    .guide,
+    .Q {
+        font-size: 12px;
+        padding: 5px;
+    }
+
+    .guide::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/header_flag_pc.svg) no-repeat center;
+        width: 13px;
+        height: 12px;
+        transform: translate(-3px, 0px);
+        margin-left: 3px;
+    }
+
+    .Q::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/header_q_pc.svg) no-repeat center;
+        width: 12px;
+        height: 12px;
+        transform: translate(-6px, 0px);
+        margin-left: 6px;
+    }
+
+    /* 会員登録について */
+    .right {
+        position: relative;
+    }
+
+    .drop-down {
+        display: none;
+        width: 180px;
+        position: absolute;
+        right: 8%;
+        margin-top: 5px;
+        z-index: 10;
+    }
+
+    .right:hover .drop-down {
+        display: block;
+        /*Gナビメニューにホバーしたら表示*/
+    }
+
+    .drop-down-list {
+        background-color: #fff;
+        position: relative;
+        max-width: 100%;
+        height: auto;
+        text-align: left;
+        box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+            0 3px 6px rgba(51, 51, 51, 0.08);
+    }
+
+    .drop-down-list:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+            0 3px 6px rgba(51, 51, 51, 0.08);
+        transition: all 0.3s;
+    }
+
+    .drop-down-list a:hover {
+        transform: translateY(-2px);
+        opacity: 0.7;
+        transition: all 0.3s;
+    }
+
+    .drop-down-list a {
+        text-decoration: none;
+        font-size: 14px;
+        display: block;
+        padding: 15px 32% 15px 5px;
+    }
+
+    .right img {
+        position: relative;
+    }
+
+    .right img:hover {
+        transform: translateY(-2px);
+        opacity: 0.7;
+        transition: all 0.3s;
+    }
+
+    /*========= グローバルナビレイアウトのためのCSS ============================*/
+    .g-nav {
+        padding-top: 35px;
+        align-items: center;
+    }
+
+    .g-nav-list a:hover {
+        transform: translateY(-2px);
+        opacity: 0.7;
+        transition: all 0.3s;
+    }
+
+    .g-nav-list ul {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    .g-nav li {
+        list-style: none;
+        text-align: center;
+        padding: 10px;
+    }
+
+    .g-nav li a {
+        text-decoration: none;
+        display: block;
+        font-size: 14px;
+    }
+
+    /* ナビのドロップメニュー */
+    .for-g-nav-drop {
+        position: relative;
+    }
+
+    .gnav-drop-down {
+        display: none;
+        position: absolute;
+        width: 130px;
+        left: -11%;
+        z-index: 2;
+    }
+
+    .gnav-drop-down a {
+        font-size: 14px;
+    }
+
+    .for-g-nav-drop:hover .gnav-drop-down {
+        display: block;
+    }
+
+    .g-nav-drop-down-list {
+        background-color: #fff;
+        max-width: 100%;
+        height: auto;
+        padding: 15px 5px;
+        text-align: left;
+        box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+            0 3px 6px rgba(51, 51, 51, 0.08);
+        z-index: 2;
+        position: relative;
+    }
+
+    .g-nav-drop-down-list:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 7px 14px rgba(51, 51, 51, 0.1),
+            0 3px 6px rgba(51, 51, 51, 0.08);
+        transition: all 0.3s;
+    }
+
+    .g-nav-drop-down-list a:hover {
+        transform: translateY(-2px);
+        opacity: 0.7;
+        transition: all 0.3s;
+    }
+
+    .g-nav-drop-down-list:first-child {
+        margin-top: 9%;
+    }
+
+    .g-nav-drop-down-list a {
+        text-decoration: none;
+    }
+
+    /* ナビの飾りアイコン */
+    .nation::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/nav_nationtour.svg) no-repeat center;
+        width: 25px;
+        height: 42px;
+        margin-right: 8px;
+        transform: translateY(10px);
+    }
+
+    .group::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/nav_grouptour.svg) no-repeat center;
+        width: 54px;
+        height: 32px;
+        margin-right: 8px;
+        transform: translateY(10px);
+    }
+
+    .inquiry::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/nav_book.svg) no-repeat center;
+        width: 32px;
+        height: 37px;
+        margin-right: 8px;
+        transform: translateY(10px);
+    }
+
+    .shop::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/nav_shop.svg) no-repeat center;
+        width: 37px;
+        height: 38px;
+        margin-right: 8px;
+        transform: translateY(10px);
+    }
+
+    /*=============　会社挨拶　===============*/
+    .greeting-img {
+        margin: auto;
+        max-width: 1200px;
+        height: 300px;
+    }
+
+    .greeting-img img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .lead-text {
+        font-size: 21px;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 10px;
+    }
+
+    .greeting-text {
+        font-size: 16px;
+        font-weight: 400px;
+        max-width: 800px;
+        margin: auto;
+        text-align: justify;
+        padding-top: 20px;
+    }
+
+    /*=============　サービス　===============*/
+    .scene_text1 {
+        font-size: 16px;
+        font-weight: 700;
+        color: #fff;
+        background-color: #E59A9A;
+        width: 250px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        filter: drop-shadow(7px 7px 0 #C67788);
+        margin-bottom: 25px;
+    }
+
+    .scene_text2 {
+        font-size: 16px;
+        font-weight: 700;
+        color: #fff;
+        background-color: #E59A9A;
+        width: 250px;
+        height: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        filter: drop-shadow(7px 7px 0 #C67788);
+        margin-bottom: 25px;
+    }
+
+    .scene_text1-1 {
+        margin-bottom: 30px;
+    }
+
+    #service ul {
+        margin: auto;
+        text-align: center;
+    }
+
+    #service ul li {
+        text-align: center;
+        display: inline-block;
+        vertical-align: top;
+        margin: auto 80px;
+    }
+
+    #service ul li img {
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /*=============　セカンドテキスト　===============*/
+
+    .second-text {
+        font-size: 16px;
+        color: #333333;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    .second-text2 {
+        font-size: 16px;
+        color: #333333;
+        font-weight: 700;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+
+    /*=============　来店予約ボタン　===============*/
+    .reservation-btn {
+        display: block;
+        text-align: center;
+        background-color: #F4F4F2;
+    }
+
+    #reservation a {
+        display: block;
+        text-align: center;
+        font-weight: 700;
+        color: #fff;
+        background-color: #E5983C;
+        width: 300px;
+        height: auto;
+        margin: 20px auto;
+        padding: 10px 0;
+        border-radius: 50px;
+        transition: 0.5s;
+    }
+
+    #reservation a:hover {
+        background: #df6b3a;
+        color: #fff;
+        transition: 0.5s;
+        /*ふわっとさせる指定*/
+    }
+
+    /*=============　シーン別　===============*/
+    .contents-title {
+        font-size: 28px;
+        font-weight: 700;
+        color: #004076;
+    }
+
+    #second_service {
+        margin-bottom: 50px;
+    }
+
+    #second_service ul {
+        text-align: center;
+    }
+
+    #second_service ul li {
+        text-align: center;
+        position: relative;
+        display: inline-block;
+        vertical-align: top;
+        margin: auto 20px;
+    }
+
+    .contents-text {
+        margin: auto;
+        position: relative;
+        cursor: pointer;
+        max-width: 390px;
+        height: 240px;
+        overflow: hidden;
+    }
+
+    .contents-text p {
+        width: 100%;
+        height: 45px;
+        background-color: rgba(255, 255, 255, .7);
+        position: absolute;
+        left: 50%;
+        transform: translate(-50%, -100%);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-right: 0;
+        margin-left: auto;
+    }
+
+    .contents-text:hover p {
+        text-decoration: underline #333333;
+    }
+
+    .contents-text img {
+        transform: scale(1);
+        transition: .3s ease-in-out;
+    }
+
+    .contents-text:hover img {
+        transform: scale(1.3);
+    }
+
+    /*=============　カレンダー　===============*/
+    .search-content {
+        background-color: #e8e8e8;
+        padding: 10px;
+        margin: 0px auto;
+        text-align: center;
+        /*ナビの位置と形状*/
+        top: 0;
+        left: 0;
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 70px;
+    }
+
+    .search-content.panelactive form {
+        display: block;
+    }
+
+    .search-content form {
+        margin: auto;
+        width: 360px;
+    }
+
+    .from-area input,
+    .destination-area select,
+    .month-area select,
+    .keyword-area input {
+        margin: 2px auto 10px;
+        text-align: center;
+        padding: 7px;
+        width: 360px;
+        background-color: #fff;
+        border: 1px solid #bfbfbf;
+        border-radius: 7px;
+        appearance: menulist;
+    }
+
+    .for-calendar::after {
+        display: block;
+        content: "";
+        background: url(../img/header-button_calendar.svg) no-repeat bottom / 100%;
+        width: 18px;
+        height: 19px;
+        transform: translate(1200%, -210%);
+    }
+
+    .for-calendar {
+        height: 50px;
+    }
+
+    .keyword-area input {
+        margin-bottom: 2px;
+    }
+
+    .example-sentence {
+        font-size: 10px;
+        font-weight: 400;
+        text-align: right;
+        margin: 0;
+    }
+
+    .serch-button input {
+        padding: 5px 50px;
+        margin-top: 10px;
+        background-color: #74b290;
+        color: #fff;
+        border-radius: 7px;
+        border: none;
+    }
+
+    .serch-button :hover {
+        transform: translateY(-2px);
+        box-shadow: 0 7px 14px rgba(50, 50, 93, 0.1), 0 3px 6px rgba(0, 0, 0, 0.08);
+        opacity: 0.7;
+    }
+
+    /*=============　FOOTER　===================================================*/
+    .footer-wrapper {
+        margin: 30px 0 100px;
+        position: relative;
+    }
+
+    .book-area {
+        background-color: #e6eaed;
+        max-width: 100%;
+        text-align: center;
+        padding: 35px;
+        margin-bottom: 40px;
+    }
+
+    .book-area p {
+        color: #212a60;
+        font-weight: 400;
+        font-size: 21px;
+    }
+
+    .book-area .tel {
+        font-size: 36px;
+        font-weight: 400;
+        text-align: center;
+    }
+
+    .book-area .tel ::before {
+        content: "";
+        display: inline-block;
+        background: url(../img/book-area_icon.png) no-repeat;
+        background-size: contain;
+        background-position: bottom;
+        width: 37px;
+        height: 37px;
+    }
+
+    .book-area .tel a:hover {
+        opacity: 0.7;
+    }
+
+    .bottom-area {
+        margin: 0 auto 40px;
+        text-align: center;
+        display: flex;
+        justify-content: center;
+    }
+
+    .bottom-area p {
+        padding: 0 10px;
+    }
+
+    .bottom-area h1 {
+        padding: 10px 0;
+    }
+
+    .footer-text1,
+    .footer-text2 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .footer-text1 p,
+    .footer-text2 p {
+        margin: 20px;
+    }
+
+    h1.footer-logo {
+        text-align: center;
+        padding: 10px 0 20px 0;
+    }
+
+    /*=============　banner　===============*/
+    .banner {
+        margin: 0 auto 120px;
+        display: flex;
+        justify-content: center;
+    }
+
+    .banner img {
+        max-width: 100%;
+    }
+
+    .banner1,
+    .banner2,
+    .banner3 {
+        margin: 0px;
+    }
+
+    /*=============　SNSのアイコン　===============*/
+    .icon-content {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 120px;
+    }
+
+    .icon-content img {
+        width: 80%;
+        height: auto;
+    }
+
+    .icon-content li {
+        padding: 0px 30px;
+    }
+
+    /*=============　トップへ戻るボタン　===============*/
+    .back-to-top {
+        position: fixed;
+        bottom: 5px;
+        right: 5px;
+    }
+
+    .back-to-top img {
+        width: 80%;
+        height: auto;
+    }
+
+    /*=============　お問い合わせボタン　=================================*/
+    .background {
+        background-color: #e6eaed;
+        width: 100%;
+        height: 135px;
+        margin: 100px auto;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .book-btn-area {
+        display: block;
+        background: #004076;
+        width: 355px;
+        height: auto;
+        border-radius: 30px;
+        text-align: center;
+        margin: 25px 0;
+    }
+
+    p.text {
+        padding: 5px;
+    }
+
+    .text a {
+        color: #fff;
+    }
+
+    .detail-text {
+        font-size: 18px;
+    }
+
+    .book-text {
+        font-size: 24px;
+    }
+
+    .book-btn-area:hover {
+        transform: translateY(-2px);
+        transition: 0.5s;
+        background: #00146d;
+    }
+}

@@ -205,57 +205,59 @@ function horizontalScroll() {
 }
 ////////////////// GSAP canvas ダスト 関数
 function initCanvasDust() {
-  const canvas = document.querySelector('[data-dustcanvas]');
-  const ctx = canvas.getContext("2d");
-  canvas.width = window.innerWidth;
-  canvas.height = window.innerHeight * 0.35;
-  ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
-  ctx.shadowBlur = 20;
-  ctx.shadowColor = 'rgba(255, 255, 255, 1)';
-  const dusts = [];
-  for (let i = 0; i < 20; i++) {
-    dusts.push({
-      x: Math.random() * canvas.width,
-      y: Math.random() * canvas.height,
-      speedX: (Math.random() - 0.5) * 0.3,
-      speedY: (Math.random() - 0.5) * 0.3,
-    })
-  }
-  function draw() {
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
-    dusts.forEach((dust) => {
-      dust.x += dust.speedX;
-      dust.y += dust.speedY;
-      ctx.beginPath();
-      // 外側の光
-      ctx.shadowBlur = 20;
-      ctx.shadowColor = 'rgba(255, 255, 255, 0.15)';
-      // 円のグラデーション
-      const gradient = ctx.createRadialGradient(
-        dust.x, dust.y, 0,
-        dust.x, dust.y, 22
-      );
-      gradient.addColorStop(0, 'rgba(255, 255, 255, 0.3)');
-      gradient.addColorStop(0.25, 'rgba(255, 255, 255, 0.12)');
-      gradient.addColorStop(0.6, 'rgba(255, 255, 255, 0.04)');
-      gradient.addColorStop(1, 'rgba(255, 255, 255, 0)');
-      ctx.fillStyle = gradient;
-      ctx.beginPath();
-      ctx.arc(dust.x, dust.y, 22, 0, Math.PI * 2);
-      ctx.fill();
-      // 光の設定をリセット
-      ctx.shadowBlur = 0;
+  const canvas = document.querySelectorAll('[data-dustcanvas]');
+  canvas.forEach((canvas) => {
+    const ctx = canvas.getContext("2d");
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight * 0.40;
+    ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+    ctx.shadowBlur = 20;
+    ctx.shadowColor = 'rgba(255, 255, 255, 1)';
+    const dusts = [];
+    for (let i = 0; i < 20; i++) {
+      dusts.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        speedX: (Math.random() - 0.5) * 0.3,
+        speedY: (Math.random() - 0.5) * 0.3,
+      })
+    }
+    function draw() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      dusts.forEach((dust) => {
+        dust.x += dust.speedX;
+        dust.y += dust.speedY;
+        ctx.beginPath();
+        // 外側の光
+        ctx.shadowBlur = 20;
+        ctx.shadowColor = 'rgba(255, 255, 255, 0.15)';
+        // 円のグラデーション
+        const gradient = ctx.createRadialGradient(
+          dust.x, dust.y, 0,
+          dust.x, dust.y, 22
+        );
+        gradient.addColorStop(0, 'rgba(255, 255, 255, 0.3)');
+        gradient.addColorStop(0.25, 'rgba(255, 255, 255, 0.12)');
+        gradient.addColorStop(0.6, 'rgba(255, 255, 255, 0.04)');
+        gradient.addColorStop(1, 'rgba(255, 255, 255, 0)');
+        ctx.fillStyle = gradient;
+        ctx.beginPath();
+        ctx.arc(dust.x, dust.y, 22, 0, Math.PI * 2);
+        ctx.fill();
+        // 光の設定をリセット
+        ctx.shadowBlur = 0;
+      });
+      requestAnimationFrame(draw);
+    }//描画処理の関数
+    draw();
+    gsap.to(canvas, {//5秒ごとの往復ループを無限に繰り返し
+      duration: 5,
+      repeat: -1,
+      repeatRefresh: true,
+      yoyo: true,
     });
-    requestAnimationFrame(draw);
-  }//描画処理の関数
-  draw();
-  gsap.to(canvas, {//5秒ごとの往復ループを無限に繰り返し
-    duration: 5,
-    repeat: -1,
-    repeatRefresh: true,
-    yoyo: true,
   });
-};
+}
 ////////////////// GSAP グリッチ 関数
 // function initGlitchEffect() {
 //   const jolt = (sel, sign) => gsap.to(sel, {

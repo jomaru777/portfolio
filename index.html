@@ -8,17 +8,20 @@
   <meta name="description" content="尾田 未和子のポートフォリオ">
   <link rel="icon" type="image/png" sizes="32x32" href="/common/img/favicon.png?3">
   <link rel="apple-touch-icon" sizes="180x180" href="/common/img/favicon.png?3">
-  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&family=M+PLUS+2:wght@100..900&family=Hina+Mincho&family=ZCOOL+QingKe+HuangYou&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Dancing+Script:wght@400..700&display=swap" rel="stylesheet">
-  
+  <link
+    href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic&family=M+PLUS+2:wght@100..900&family=Hina+Mincho&family=ZCOOL+QingKe+HuangYou&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Dancing+Script:wght@400..700&display=swap"
+    rel="stylesheet">
+
   <script src="/common/js/gsap.min.js"></script>
   <script src="/common/js/ScrollTrigger.min.js"></script>
 
   <script src="/common/js/common.js"></script>
 
   <link rel="stylesheet" href="/common/css/reset.css">
-  <link rel="stylesheet" href="/common/css/output.css">
-  
+  <!-- <link rel="stylesheet" href="/common/css/output.css"> -->
+
   <link rel="stylesheet" href="/common/css/common.css">
+  <link rel="stylesheet" href="/top/css/top.css">
 </head>
 
 <body>
@@ -79,7 +82,7 @@
       <div id="hzTrack" class="hzTrack">
         <section id="HELLO" data-section="section" class="sectionWrap">
           <div class="sectionBlock">
-            <div class="flex gap-x-3.5">
+            <div class="helloFlx">
               <div>
                 <p data-animation="fadeBlur" data-animation="fadeIn" class="helloTxt fade-blur fade-in">はじめまして。
                   <br>コーダー<span class="small">(フロントエンドディベロッパー寄り)</span>の<span class="name">尾田 未和子</span>です。
@@ -89,18 +92,16 @@
                   <span>🌱</span>
                   <span>フロントエンドエンジニアになるべく、React / TS / Next.js 独学中・・<span class="blinkingcursor">・</span><br>大好きなキャラメルポップコーンをレビューできるアプリを開発したので是非見てください</span>
                 </p>
-                <ul class="journeyList">
+                <ul class="journeyList goal">
                   <li class="journeyListCont">
                     <h2 class="journeyListCont_top">
-                      <span class="journeyListCont_topTtl">01 // CURRENT</span>
-                      <span class="dot"></span>
+                      <span class="journeyListCont_topTtl">CURRENT</span><span class="dot"></span>
                     </h2>
                     <p>Webコーダー <span class="spbr">/ フロントエンド志向</span></p>
                   </li>
                   <li class="journeyListCont">
                     <h2 class="journeyListCont_top">
-                      <span class="journeyListCont_topTtl">02 // FUTURE</span>
-                      <span class="dot dashed"></span>
+                      <span class="journeyListCont_topTtl">FUTURE</span><span class="dot dashed"></span>
                     </h2>
                     <p>フロントエンドエンジニア</p>
                   </li>
@@ -151,6 +152,16 @@
           <div class="sectionBlock">
             <p class="desiTxt">I care about clean, thoughtful code —<br> and I know how to turn design into a smooth,
               responsive experience.<span class="blinkingcursor">|</span></p>
+            <div class="code_window">
+              <div class="window_bar">
+                <span class="window_dot"></span><span class="window_dot"></span><span class="window_dot"></span>
+                <span>happy-coding.js</span>
+              </div>
+              <pre><code><em>const</em> idea = <q>"make it fun!"</q>;
+              <em>function</em> createWebsite() {
+                <em>return</em> <q>"something lovely"</q>;
+              }</code></pre>
+            </div>
           </div>
           <div class="sectionImg"><canvas data-dustcanvas="FRONTEND" class="dustCanvas"></canvas></div>
         </section>
@@ -174,7 +185,7 @@
       <p data-currentTtl="currentTtl" class="currentTtl"></p>
     </div>
 
-    
+
     <!-- <div class="glitch">
       <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>
       <span class="gl-main"><span class="gl-layer gl-01"></span><span class="gl-layer gl-02"></span></span>

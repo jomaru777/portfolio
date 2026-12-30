@@ -1,0 +1,165 @@
+@charset "utf-8";
+
+
+/* HELLO */
+.helloFlx{
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.helloTxt {
+  font-size: clamp(0.875rem,3vw,1.5rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.helloTxt .small {
+  font-size: clamp(0.75rem,3vw,1rem);
+  font-weight: 500;
+}
+.name {
+  display: inline-block;
+  position: relative;
+}
+.name::before {
+  content: "おだ　みわこ";
+  position: absolute;
+  top: -1.2em;
+  left: 0;
+  width: 100%;
+  font-size: 0.35em;
+  letter-spacing: 1.2em;
+  text-align: center;
+  opacity: 0.7;
+}
+.helloTxt_small {
+  margin-top: 16px;
+  font-size: clamp(0.75rem,3vw,1rem);
+  font-weight: 500;
+  transition-delay: .2s !important;
+}
+.nowDoingTxt {
+  display: flex;
+  gap: 8px;
+  width: fit-content;
+  margin-top: 24px;
+  padding: 16px;
+  font-size: clamp(0.675rem,2vw,0.875rem);
+  font-weight: 500;
+  background-color: rgb(0 0 0 / 0.05);
+  border: 1px solid var(--border-gr);
+  border-radius: 9999px;
+  transition-delay: .3s !important;
+}
+/* current future こだわり */
+.journeyList {
+  position: relative;
+  display: flex;
+  margin-top: 32px;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-gr);
+}
+.journeyListCont {
+  flex: 1;
+  padding: 20px 16px;
+  background-color: #FFF;
+}
+.journeyListCont:not(:first-child) {
+  border-left: 1px solid var(--border-gr);
+}
+.journeyListCont_top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.75rem;
+}
+.journeyListCont_topTtl {
+  font-family: "M PLUS 2", sans-serif;
+}
+.journeyListCont .dot::before {
+  background: #4B0090;
+}
+.journeyListCont:nth-child(2) .dot::before {
+  opacity: 0.2;
+}
+.technologies {
+  position: absolute;
+  top: 64px;
+  right: 0;
+}
+.technologies > p {
+  font-family: "Kaiso-Next-B", sans-serif;
+  font-size: 2rem;
+  color: #ddd;
+  line-height: 1;
+}
+.technologies > p:not(:first-child) {
+  padding-top: 16px;
+}
+.journeyListCont dt {
+  font-family: "Kaiso-Next-B", sans-serif;
+  font-size: 1.125rem;
+}
+.journeyListCont p {
+  margin-top: 12px;
+}
+/* こだわり */
+.journeyList.goal::after {
+  content: '';
+  display: block;
+  position: absolute;
+  inset: 0;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: url("data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2024%2024'%20height='24px'%20width='24px'%20fill='%23000000'%3e%3cpath%20d='M16.18,13H4V11H16.18l-5.6-5.6L12,4l8,8l-8,8l-1.42-1.4l5.6-5.6Z'/%3e%3c/svg%3e") no-repeat center center / cover;
+  background-size: 24px;
+  pointer-events: none;
+}
+
+
+/* FRONTEND */
+/* code_window */
+.code_window {
+  position: absolute;
+  z-index: 9;
+  right: 8%;
+  bottom: 16%;
+  transform: rotate(4deg);
+  width: min(370px, 38%);
+  background: #fff6e9;
+  border: 2px solid #28233d;
+  box-shadow: 8px 8px 0 #ed5798;
+}
+.window_bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 25px;
+  padding: 0 8px;
+  font: 9px "DotGothic16";
+  color: #fff;
+  background: #28233d;
+}
+.window_bar span {margin-inline-start: auto;}
+.window_dot {
+  width: 7px;
+  height: 7px;
+  background: #f05b9b;
+  border-radius: 50%;
+}
+.window_dot:nth-child(2) {background-color: #ffe47c;}
+.window_dot:nth-child(3) {background-color: #8fd6bd;}
+.code_window pre {
+  padding: 12px 17px;
+  font: 12px / 1.9 "DotGothic16";
+  white-space: pre-wrap;
+}
+.code_window em {
+  color: #ed5798;
+  font-style: normal;
+}
+.code_window q {color: #168b77;}
+q::before {content: open-quote;}
+q::after { content: close-quote;}
